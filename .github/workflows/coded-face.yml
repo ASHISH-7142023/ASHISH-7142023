@@ -1,16 +1,11 @@
 name: Sync Coded Face Portrait
 
 on:
-  schedule:
-    # Checks every 6 hours for GitHub profile photo updates
-    - cron: "0 */6 * * *"
+  # Manual trigger only while using a custom uploaded portrait in coded-face.svg.
+  # Uncomment schedule below if you want it to overwrite from your GitHub profile avatar automatically:
+  # schedule:
+  #   - cron: "0 */6 * * *"
   workflow_dispatch:
-  push:
-    branches:
-      - main
-    paths:
-      - ".github/workflows/coded-face.yml"
-      - ".github/scripts/generate-coded-face.py"
 
 permissions:
   contents: write
