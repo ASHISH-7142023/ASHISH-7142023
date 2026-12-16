@@ -40,5 +40,6 @@ jobs:
           git config user.email github-actions@github.com
           git add coded-face.svg
           if git commit -m "chore: sync coded-face.svg with GitHub profile photo"; then
+            git pull --rebase origin main
             git push
           fi
