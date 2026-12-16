@@ -247,12 +247,12 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
             elif kind == cur_kind or ch == " ":
                 run_buf.append(ch)
             else:
-                fill = "url(#nameGrad)" if cur_kind == "block" else "#16a34a"
+                fill = "url(#gradGold)" if cur_kind == "block" else "#ca8a04"
                 tspans_name.append(f'<tspan fill="{fill}">{"".join(run_buf)}</tspan>')
                 run_buf = [ch]
                 cur_kind = kind
         if run_buf:
-            fill = "url(#nameGrad)" if cur_kind == "block" else "#16a34a"
+            fill = "url(#gradGold)" if cur_kind == "block" else "#ca8a04"
             tspans_name.append(f'<tspan fill="{fill}">{"".join(run_buf)}</tspan>')
         name_lines.append(
             f'      <text x="552" y="{yy}" font-size="11.5" font-weight="700" opacity="0" xml:space="preserve">{"".join(tspans_name)}<animate attributeName="opacity" from="0" to="1" begin="{delay}s" dur="0.3s" fill="freeze" /></text>'
@@ -290,7 +290,7 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Ashish Ranjan Singh ASCII Portrait and Terminal Profile">
   <defs>
     <radialGradient id="faceGlow" cx="24%" cy="52%" r="48%">
-      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.11" />
+      <stop offset="0%" stop-color="#facc15" stop-opacity="0.11" />
       <stop offset="65%" stop-color="#0d1117" stop-opacity="0.02" />
       <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
     </radialGradient>
@@ -298,10 +298,10 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
       <stop offset="0%" stop-color="#161b22" />
       <stop offset="100%" stop-color="#0d1117" />
     </linearGradient>
-    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#4ade80" />
-      <stop offset="55%" stop-color="#22c55e" />
-      <stop offset="100%" stop-color="#38bdf8" />
+    <linearGradient id="gradGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#facc15" />
+      <stop offset="55%" stop-color="#4ade80" />
+      <stop offset="100%" stop-color="#22d3ee" />
     </linearGradient>
     <clipPath id="cardClip">
       <rect x="0" y="0" width="1200" height="560" rx="16" ry="16" />
@@ -325,13 +325,19 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
 {ascii_block}
     </g>
 
-    <!-- Divider -->
+    <!-- Divider & HUD Corner Brackets -->
     <line x1="518" y1="62" x2="518" y2="528" stroke="#30363d" stroke-width="1" stroke-dasharray="4 4" />
+    <g>
+      <path d="M538,70 L538,54 L554,54" fill="none" stroke="#38bdf8" stroke-width="2" />
+      <path d="M1156,54 L1172,54 L1172,70" fill="none" stroke="#38bdf8" stroke-width="2" />
+      <path d="M538,522 L538,538 L554,538" fill="none" stroke="#22c55e" stroke-width="2" />
+      <path d="M1156,538 L1172,538 L1172,522" fill="none" stroke="#22c55e" stroke-width="2" />
+    </g>
 
     <!-- Neofetch Info Panel -->
     <g font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace">
 {name_block}
-      <line x1="552" y1="136" x2="1156" y2="136" stroke="#22c55e" stroke-opacity="0.35" stroke-width="1.5" />
+      <line x1="552" y1="136" x2="1156" y2="136" stroke="#ca8a04" stroke-opacity="0.45" stroke-width="1.5" />
 
 {specs_block}
 
@@ -344,8 +350,8 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
     </g>
   </g>
 
-  <!-- Outer Cyber Frame -->
-  <rect x="1" y="1" width="1198" height="558" rx="16" ry="16" fill="none" stroke="#22c55e" stroke-opacity="0.28" stroke-width="1.5" />
+  <!-- Outer Cyber Gold Frame -->
+  <rect x="1" y="1" width="1198" height="558" rx="16" ry="16" fill="none" stroke="#facc15" stroke-opacity="0.32" stroke-width="1.5" />
 </svg>
 """
 
