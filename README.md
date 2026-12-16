@@ -253,7 +253,7 @@ Here are select projects demonstrating my system design, full-stack, and graphic
 ### 📊 3D GitHub Contribution Graph
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D GitHub Contribution Graph" width="100%" />
+  <img loading="lazy" src="./profile-3d-contrib/profile-night-green.svg" alt="3D GitHub Contribution Graph" width="100%" />
 </p>
 
 ---

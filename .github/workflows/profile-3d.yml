@@ -23,6 +23,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d-settings.json
+
+      - name: Enhance 3D SVG animations
+        run: node .github/scripts/enhance-3d-svg.mjs
 
       - name: Commit & Push
         run: |
