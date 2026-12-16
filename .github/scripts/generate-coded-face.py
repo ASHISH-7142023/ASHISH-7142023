@@ -224,9 +224,43 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
         ("Status", "Open to SWE / ASE / Full-Stack Roles"),
     ]
 
+    name_art = [
+        " █████╗  ███████╗██╗  ██╗██╗███████╗██╗  ██╗",
+        "██╔══██╗██╔════╝██║  ██║██║██╔════╝██║  ██║",
+        "███████║███████╗███████║██║███████╗███████║",
+        "██╔══██║╚════██║██╔══██║██║╚════██║██╔══██║",
+        "██║  ██║███████║██║  ██║██║███████║██║  ██║",
+        "╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝╚══════╝╚═╝  ╚═╝",
+    ]
+    name_lines: list[str] = []
+    for i, row_text in enumerate(name_art):
+        yy = 66 + i * 12
+        delay = round(0.05 + i * 0.04, 2)
+        tspans_name: list[str] = []
+        cur_kind: str | None = None
+        run_buf: list[str] = []
+        for ch in row_text:
+            kind = "block" if ch == "█" else "shadow"
+            if cur_kind is None:
+                cur_kind = kind
+                run_buf.append(ch)
+            elif kind == cur_kind or ch == " ":
+                run_buf.append(ch)
+            else:
+                fill = "url(#nameGrad)" if cur_kind == "block" else "#16a34a"
+                tspans_name.append(f'<tspan fill="{fill}">{"".join(run_buf)}</tspan>')
+                run_buf = [ch]
+                cur_kind = kind
+        if run_buf:
+            fill = "url(#nameGrad)" if cur_kind == "block" else "#16a34a"
+            tspans_name.append(f'<tspan fill="{fill}">{"".join(run_buf)}</tspan>')
+        name_lines.append(
+            f'      <text x="552" y="{yy}" font-size="11.5" font-weight="700" opacity="0" xml:space="preserve">{"".join(tspans_name)}<animate attributeName="opacity" from="0" to="1" begin="{delay}s" dur="0.3s" fill="freeze" /></text>'
+        )
+
     spec_lines: list[str] = []
     for i, (k, v) in enumerate(specs):
-        yy = 142 + i * 28
+        yy = 158 + i * 25
         delay = round(0.15 + i * 0.08, 2)
         dot = '<tspan fill="#22c55e">● </tspan>' if k == "Status" else ""
         spec_lines.append(
@@ -244,11 +278,12 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
         "#e6edf3",
     ]
     swatch_lines = [
-        f'    <rect x="{552 + i * 34}" y="430" width="26" height="16" rx="4" fill="{col}" stroke="#30363d" stroke-width="1" />'
+        f'    <rect x="{552 + i * 34}" y="424" width="26" height="16" rx="4" fill="{col}" stroke="#30363d" stroke-width="1" />'
         for i, col in enumerate(swatches)
     ]
 
     ascii_block = "\n".join(ascii_rows)
+    name_block = "\n".join(name_lines)
     specs_block = "\n".join(spec_lines)
     swatch_block = "\n".join(swatch_lines)
 
@@ -262,6 +297,11 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
     <linearGradient id="headerBg" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#161b22" />
       <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4ade80" />
+      <stop offset="55%" stop-color="#22c55e" />
+      <stop offset="100%" stop-color="#38bdf8" />
     </linearGradient>
     <clipPath id="cardClip">
       <rect x="0" y="0" width="1200" height="560" rx="16" ry="16" />
@@ -290,10 +330,8 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
 
     <!-- Neofetch Info Panel -->
     <g font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace">
-      <text x="552" y="88" font-size="20" font-weight="700">
-        <tspan fill="#4ade80">ashish</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#e6edf3">{escape_xml(owner)}</tspan>
-      </text>
-      <line x1="552" y1="106" x2="1156" y2="106" stroke="#22c55e" stroke-opacity="0.35" stroke-width="1.5" />
+{name_block}
+      <line x1="552" y1="136" x2="1156" y2="136" stroke="#22c55e" stroke-opacity="0.35" stroke-width="1.5" />
 
 {specs_block}
 
@@ -301,8 +339,8 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
 {swatch_block}
 
       <!-- Tagline & Blinking Prompt -->
-      <text x="552" y="482" font-size="13" fill="#8b949e" font-style="italic">// Bridging performance engineering with aesthetic visual design</text>
-      <text x="552" y="514" font-size="14" font-weight="700" xml:space="preserve"><tspan fill="#4ade80">ashish@github</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#38bdf8">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">ready --for-deployment </tspan><tspan fill="#4ade80">█<animate attributeName="opacity" values="1;1;0;0;1" dur="1.1s" repeatCount="indefinite" /></tspan></text>
+      <text x="552" y="478" font-size="13" fill="#8b949e" font-style="italic">// Bridging performance engineering with aesthetic visual design</text>
+      <text x="552" y="512" font-size="14" font-weight="700" xml:space="preserve"><tspan fill="#4ade80">ashish@github</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#38bdf8">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">ready --for-deployment </tspan><tspan fill="#4ade80">█<animate attributeName="opacity" values="1;1;0;0;1" dur="1.1s" repeatCount="indefinite" /></tspan></text>
     </g>
   </g>
 
