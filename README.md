@@ -22,6 +22,10 @@
 [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ASHISHR31357992) 
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:singhashishranjan362@gmail.com)
 
+<p align="center">
+  <img src="./coded-face.svg" alt="Ashish Ranjan Singh Coded Face Terminal Card" width="100%" />
+</p>
+
 ---
 
 ```yml
