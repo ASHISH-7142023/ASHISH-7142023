@@ -15,5 +15,40 @@
       "#26a641",
       "#39d353"
     ]
+  },
+  {
+    "type": "rainbow",
+    "fileName": "profile-night-rainbow.svg",
+    "backgroundColor": "#0d1117",
+    "foregroundColor": "#e6edf3",
+    "strongColor": "rgb(255,200,55)",
+    "weakColor": "#8b949e",
+    "radarColor": "rgb(255,200,55)",
+    "growingAnimation": true,
+    "saturation": "50%",
+    "contribLightness": [
+      "20%",
+      "40%",
+      "60%",
+      "80%",
+      "100%"
+    ]
+  },
+  {
+    "type": "normal",
+    "fileName": "profile-night-view.svg",
+    "backgroundColor": "#0d1117",
+    "foregroundColor": "#e6edf3",
+    "strongColor": "rgb(255,200,55)",
+    "weakColor": "#8b949e",
+    "radarColor": "#38bdf8",
+    "growingAnimation": true,
+    "contribColors": [
+      "#193c82",
+      "#195ad2",
+      "#1978dc",
+      "#1996e6",
+      "#19a5f0"
+    ]
   }
 ]
