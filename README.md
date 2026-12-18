@@ -31,19 +31,20 @@
 ```yml
 # system_specs.yml
 developer: Ashish Ranjan Singh
-primary_focus: Systems Architecture & High-Fidelity UIs
-current_status: Open to recruiters / Actively seeking opportunities
-key_competency: Bridging performance engineering with aesthetic visual design
-status_check: Active | 🟢 Ready for deployment
+target_roles: Full Stack Developer | Software Developer | Systems Engineer
+core_focus: End-to-End Web Applications, Distributed Backends & Scalable APIs
+tech_stack: TypeScript, React, Next.js, Java (Spring Boot), Node.js, Python (FastAPI), PostgreSQL, Redis, Docker
+key_competency: Designing reliable, testable, high-throughput systems from database schema to production UI
+current_status: Open to SWE / ASE / Full-Stack opportunities | 🟢 Ready to contribute
 ```
 
 ### ✦ Hello, World! I'm Ashish Ranjan Singh 👋
 
-I am a passionate **Full-Stack & Systems Engineer** dedicated to building premium, high-fidelity user interfaces and horizontally-scalable backend architectures. I specialize in merging high-fidelity visual design (such as glassmorphism, custom SVG forecasting charts, and smooth keyframe animations) with production-grade backend networks (Java/Spring Boot, Node.js/Express, Redis, and relational databases).
+I am a **Full-Stack Developer, Software Developer, and Systems Engineer** focused on designing reliable, scalable, end-to-end software products. I build responsive, user-centric frontend applications (**React, Next.js, TypeScript, Tailwind CSS**) backed by fault-tolerant, high-throughput services (**Java/Spring Boot, Node.js/Express, Python/FastAPI, Redis, PostgreSQL, MongoDB**) and automated CI/CD workflows (**Docker, Nginx, GitHub Actions, Pytest, Vitest, Cypress**).
 
-* **🔭 Currently building:** Real-time multi-server synchronization networks and AI-powered data pipelines.
-* **🎨 Design Philosophy:** Monospace typography, curated HSL palettes, responsive grid systems, and micro-interactions.
-* **⚡ Core Objective:** Delivering business value by optimizing backend throughput and maximizing customer UI satisfaction.
+* **🔭 Currently building:** Distributed real-time communication systems (**SyncStream**), production full-stack commerce & fintech platforms (**Singh Cake Delight**, **FinSphere AI**), and AI productivity tooling (**Generative AI NLP Workspace**).
+* **🛠️ Engineering Approach:** Clean modular architecture, type-safe APIs, security-first auth & encryption, automated E2E/unit testing, and performance optimization from database queries to client rendering.
+* **⚡ Core Objective:** Delivering maintainable, production-ready software that scales reliably under real-world workloads and creates measurable business impact.
 
 ---
 
