@@ -23,7 +23,7 @@
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:singhashishranjan362@gmail.com)
 
 <p align="center">
-  <img src="./coded-face.svg" alt="Ashish Ranjan Singh Coded Face Terminal Card" width="100%" />
+  <img src="./coded-face.svg?v=2" alt="Ashish Ranjan Singh Coded Face Terminal Card" width="100%" />
 </p>
 
 ---
