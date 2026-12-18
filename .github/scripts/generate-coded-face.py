@@ -318,7 +318,7 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
       <text x="855" y="336" text-anchor="middle" font-size="16" font-weight="700" opacity="0"><tspan fill="#4ade80">Full-Stack Developer</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#e6edf3">Software Developer</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#38bdf8">Systems Engineer</tspan><animate attributeName="opacity" from="0" to="1" begin="0.35s" dur="0.35s" fill="freeze" /></text>
 
       <!-- Tagline -->
-      <text x="855" y="376" text-anchor="middle" font-size="15" fill="#8b949e" font-style="italic" opacity="0">// End-to-End Web Apps · Scalable Backends · Production Systems<animate attributeName="opacity" from="0" to="1" begin="0.45s" dur="0.35s" fill="freeze" /></text>
+      <text x="855" y="376" text-anchor="middle" font-size="15" fill="#8b949e" font-style="italic" opacity="0">// Turning complex problems into clean, production-grade code<animate attributeName="opacity" from="0" to="1" begin="0.45s" dur="0.35s" fill="freeze" /></text>
 
       <!-- Blinking Prompt -->
       <text x="855" y="434" text-anchor="middle" font-size="18.5" font-weight="700" xml:space="preserve"><tspan fill="#4ade80">ashish@github</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#38bdf8">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">ready --for-deployment </tspan><tspan fill="#4ade80">█<animate attributeName="opacity" values="1;1;0;0;1" dur="1.1s" repeatCount="indefinite" /></tspan></text>
