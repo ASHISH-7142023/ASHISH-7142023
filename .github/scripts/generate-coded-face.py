@@ -235,12 +235,12 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
             elif kind == cur_kind or ch == " ":
                 run_buf.append(ch)
             else:
-                fill = "url(#gradAshish)" if cur_kind == "block" else "url(#gradAshishShadow)"
+                fill = "url(#gradAshish)" if cur_kind == "block" else "#6A1E3B"
                 tspans_name.append(f'<tspan fill="{fill}">{"".join(run_buf)}</tspan>')
                 run_buf = [ch]
                 cur_kind = kind
         if run_buf:
-            fill = "url(#gradAshish)" if cur_kind == "block" else "url(#gradAshishShadow)"
+            fill = "url(#gradAshish)" if cur_kind == "block" else "#6A1E3B"
             tspans_name.append(f'<tspan fill="{fill}">{"".join(run_buf)}</tspan>')
         name_lines.append(
             f'      <text x="582" y="{yy}" font-size="14.5" font-weight="700" opacity="0" xml:space="preserve">{"".join(tspans_name)}<animate attributeName="opacity" from="0" to="1" begin="{delay}s" dur="0.3s" fill="freeze" /></text>'
@@ -260,34 +260,22 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
       <stop offset="0%" stop-color="#161b22" />
       <stop offset="100%" stop-color="#0d1117" />
     </linearGradient>
-    <linearGradient id="gradAshish" gradientUnits="userSpaceOnUse" x1="770" y1="158" x2="930" y2="268">
+    <linearGradient id="gradAshish" gradientUnits="userSpaceOnUse" x1="582" y1="215" x2="1121" y2="215">
       <stop offset="0%" stop-color="#FFF3E6" />
-      <stop offset="22%" stop-color="#FFC9B9" />
-      <stop offset="48%" stop-color="#E97DA6" />
-      <stop offset="76%" stop-color="#B94273" />
-      <stop offset="100%" stop-color="#6A1E3B" />
-    </linearGradient>
-    <linearGradient id="gradAshishShadow" gradientUnits="userSpaceOnUse" x1="582" y1="158" x2="1122" y2="275">
-      <stop offset="0%" stop-color="#6A1E3B" />
-      <stop offset="35%" stop-color="#B94273" />
-      <stop offset="70%" stop-color="#6A1E3B" />
-      <stop offset="100%" stop-color="#2D0A1E" />
+      <stop offset="25%" stop-color="#FFC9B9" />
+      <stop offset="56%" stop-color="#E97DA6" />
+      <stop offset="100%" stop-color="#B94273" />
     </linearGradient>
     <linearGradient id="gradAshishLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2D0A1E" />
-      <stop offset="16%" stop-color="#6A1E3B" />
-      <stop offset="32%" stop-color="#B94273" />
-      <stop offset="44%" stop-color="#E97DA6" />
-      <stop offset="50%" stop-color="#FFF3E6" />
-      <stop offset="56%" stop-color="#FFC9B9" />
-      <stop offset="68%" stop-color="#B94273" />
-      <stop offset="84%" stop-color="#6A1E3B" />
-      <stop offset="100%" stop-color="#2D0A1E" />
+      <stop offset="0%" stop-color="#FFF3E6" />
+      <stop offset="25%" stop-color="#FFC9B9" />
+      <stop offset="56%" stop-color="#E97DA6" />
+      <stop offset="100%" stop-color="#B94273" />
     </linearGradient>
     <radialGradient id="nameGlow" cx="71%" cy="38%" r="28%">
-      <stop offset="0%" stop-color="#B94273" stop-opacity="0.16" />
-      <stop offset="45%" stop-color="#6A1E3B" stop-opacity="0.10" />
-      <stop offset="78%" stop-color="#2D0A1E" stop-opacity="0.06" />
+      <stop offset="0%" stop-color="#E97DA6" stop-opacity="0.14" />
+      <stop offset="50%" stop-color="#B94273" stop-opacity="0.09" />
+      <stop offset="82%" stop-color="#6A1E3B" stop-opacity="0.05" />
       <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
     </radialGradient>
     <clipPath id="cardClip">
