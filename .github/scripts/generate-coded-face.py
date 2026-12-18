@@ -235,12 +235,12 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
             elif kind == cur_kind or ch == " ":
                 run_buf.append(ch)
             else:
-                fill = "url(#gradGold)" if cur_kind == "block" else "#ca8a04"
+                fill = "url(#gradAshish)" if cur_kind == "block" else "url(#gradAshishShadow)"
                 tspans_name.append(f'<tspan fill="{fill}">{"".join(run_buf)}</tspan>')
                 run_buf = [ch]
                 cur_kind = kind
         if run_buf:
-            fill = "url(#gradGold)" if cur_kind == "block" else "#ca8a04"
+            fill = "url(#gradAshish)" if cur_kind == "block" else "url(#gradAshishShadow)"
             tspans_name.append(f'<tspan fill="{fill}">{"".join(run_buf)}</tspan>')
         name_lines.append(
             f'      <text x="582" y="{yy}" font-size="14.5" font-weight="700" opacity="0" xml:space="preserve">{"".join(tspans_name)}<animate attributeName="opacity" from="0" to="1" begin="{delay}s" dur="0.3s" fill="freeze" /></text>'
@@ -260,11 +260,36 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
       <stop offset="0%" stop-color="#161b22" />
       <stop offset="100%" stop-color="#0d1117" />
     </linearGradient>
-    <linearGradient id="gradGold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#facc15" />
-      <stop offset="55%" stop-color="#4ade80" />
-      <stop offset="100%" stop-color="#22d3ee" />
+    <linearGradient id="gradAshish" gradientUnits="userSpaceOnUse" x1="770" y1="158" x2="930" y2="268">
+      <stop offset="0%" stop-color="#FFF3E6" />
+      <stop offset="22%" stop-color="#FFC9B9" />
+      <stop offset="48%" stop-color="#E97DA6" />
+      <stop offset="76%" stop-color="#B94273" />
+      <stop offset="100%" stop-color="#6A1E3B" />
     </linearGradient>
+    <linearGradient id="gradAshishShadow" gradientUnits="userSpaceOnUse" x1="582" y1="158" x2="1122" y2="275">
+      <stop offset="0%" stop-color="#6A1E3B" />
+      <stop offset="35%" stop-color="#B94273" />
+      <stop offset="70%" stop-color="#6A1E3B" />
+      <stop offset="100%" stop-color="#2D0A1E" />
+    </linearGradient>
+    <linearGradient id="gradAshishLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2D0A1E" />
+      <stop offset="16%" stop-color="#6A1E3B" />
+      <stop offset="32%" stop-color="#B94273" />
+      <stop offset="44%" stop-color="#E97DA6" />
+      <stop offset="50%" stop-color="#FFF3E6" />
+      <stop offset="56%" stop-color="#FFC9B9" />
+      <stop offset="68%" stop-color="#B94273" />
+      <stop offset="84%" stop-color="#6A1E3B" />
+      <stop offset="100%" stop-color="#2D0A1E" />
+    </linearGradient>
+    <radialGradient id="nameGlow" cx="71%" cy="38%" r="28%">
+      <stop offset="0%" stop-color="#B94273" stop-opacity="0.16" />
+      <stop offset="45%" stop-color="#6A1E3B" stop-opacity="0.10" />
+      <stop offset="78%" stop-color="#2D0A1E" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
     <clipPath id="cardClip">
       <rect x="0" y="0" width="1200" height="560" rx="16" ry="16" />
     </clipPath>
@@ -273,6 +298,7 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
   <g clip-path="url(#cardClip)">
     <rect x="0" y="0" width="1200" height="560" fill="#0d1117" />
     <rect x="0" y="0" width="1200" height="560" fill="url(#faceGlow)" />
+    <rect x="0" y="0" width="1200" height="560" fill="url(#nameGlow)" />
 
     <!-- Terminal Title Bar -->
     <rect x="0" y="0" width="1200" height="40" fill="url(#headerBg)" />
@@ -299,7 +325,7 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
     <!-- Neofetch Hero Panel -->
     <g font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace">
 {name_block}
-      <line x1="572" y1="296" x2="1138" y2="296" stroke="#ca8a04" stroke-opacity="0.45" stroke-width="1.5" />
+      <line x1="572" y1="296" x2="1138" y2="296" stroke="url(#gradAshishLine)" stroke-width="2" />
 
       <text x="855" y="334" text-anchor="middle" font-size="14" font-weight="700" opacity="0"><tspan fill="#4ade80">Full-Stack Developer</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#e6edf3">Software Developer</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#38bdf8">Systems Engineer</tspan><animate attributeName="opacity" from="0" to="1" begin="0.35s" dur="0.35s" fill="freeze" /></text>
 
