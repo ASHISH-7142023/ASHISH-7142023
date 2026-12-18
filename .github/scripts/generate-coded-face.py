@@ -222,7 +222,7 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
     ]
     name_lines: list[str] = []
     for i, row_text in enumerate(name_art):
-        yy = 148 + i * 17
+        yy = 170 + i * 17
         delay = round(0.05 + i * 0.04, 2)
         tspans_name: list[str] = []
         cur_kind: str | None = None
@@ -246,24 +246,8 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
             f'      <text x="582" y="{yy}" font-size="14.5" font-weight="700" opacity="0" xml:space="preserve">{"".join(tspans_name)}<animate attributeName="opacity" from="0" to="1" begin="{delay}s" dur="0.3s" fill="freeze" /></text>'
         )
 
-    swatches = [
-        "#161b22",
-        "#166534",
-        "#22c55e",
-        "#4ade80",
-        "#38bdf8",
-        "#facc15",
-        "#f34b7d",
-        "#e6edf3",
-    ]
-    swatch_lines = [
-        f'      <rect x="{716 + i * 36}" y="388" width="26" height="16" rx="4" fill="{col}" stroke="#30363d" stroke-width="1" />'
-        for i, col in enumerate(swatches)
-    ]
-
     ascii_block = "\n".join(ascii_rows)
     name_block = "\n".join(name_lines)
-    swatch_block = "\n".join(swatch_lines)
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Ashish Ranjan Singh ASCII Portrait and Terminal Profile">
   <defs>
@@ -315,18 +299,15 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
     <!-- Neofetch Hero Panel -->
     <g font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace">
 {name_block}
-      <line x1="572" y1="274" x2="1138" y2="274" stroke="#ca8a04" stroke-opacity="0.45" stroke-width="1.5" />
+      <line x1="572" y1="296" x2="1138" y2="296" stroke="#ca8a04" stroke-opacity="0.45" stroke-width="1.5" />
 
-      <text x="855" y="312" text-anchor="middle" font-size="14" font-weight="700" opacity="0"><tspan fill="#4ade80">Full-Stack Developer</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#e6edf3">Software Developer</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#38bdf8">Systems Engineer</tspan><animate attributeName="opacity" from="0" to="1" begin="0.35s" dur="0.35s" fill="freeze" /></text>
+      <text x="855" y="334" text-anchor="middle" font-size="14" font-weight="700" opacity="0"><tspan fill="#4ade80">Full-Stack Developer</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#e6edf3">Software Developer</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#38bdf8">Systems Engineer</tspan><animate attributeName="opacity" from="0" to="1" begin="0.35s" dur="0.35s" fill="freeze" /></text>
 
       <!-- Tagline -->
-      <text x="855" y="350" text-anchor="middle" font-size="13" fill="#8b949e" font-style="italic" opacity="0">// End-to-End Web Architecture · Scalable Backends · Production Systems<animate attributeName="opacity" from="0" to="1" begin="0.45s" dur="0.35s" fill="freeze" /></text>
-
-      <!-- Palette Swatches -->
-{swatch_block}
+      <text x="855" y="370" text-anchor="middle" font-size="13" fill="#8b949e" font-style="italic" opacity="0">// End-to-End Web Architecture · Scalable Backends · Production Systems<animate attributeName="opacity" from="0" to="1" begin="0.45s" dur="0.35s" fill="freeze" /></text>
 
       <!-- Blinking Prompt -->
-      <text x="855" y="462" text-anchor="middle" font-size="14.5" font-weight="700" xml:space="preserve"><tspan fill="#4ade80">ashish@github</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#38bdf8">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">ready --for-deployment </tspan><tspan fill="#4ade80">█<animate attributeName="opacity" values="1;1;0;0;1" dur="1.1s" repeatCount="indefinite" /></tspan></text>
+      <text x="855" y="420" text-anchor="middle" font-size="14.5" font-weight="700" xml:space="preserve"><tspan fill="#4ade80">ashish@github</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#38bdf8">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">ready --for-deployment </tspan><tspan fill="#4ade80">█<animate attributeName="opacity" values="1;1;0;0;1" dur="1.1s" repeatCount="indefinite" /></tspan></text>
     </g>
   </g>
 
