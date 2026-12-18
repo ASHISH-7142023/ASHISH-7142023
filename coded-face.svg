@@ -109,13 +109,13 @@
       <text x="582" y="272" font-size="14.5" font-weight="700" opacity="0" xml:space="preserve"><tspan fill="#6A1E3B">╚═╝   ╚═╝   ╚═════╝   ╚═╝   ╚═╝  ╚═════╝   ╚═════╝   ╚═╝   ╚═╝</tspan><animate attributeName="opacity" from="0" to="1" begin="0.29s" dur="0.3s" fill="freeze" /></text>
       <line x1="572" y1="296" x2="1138" y2="296" stroke="url(#gradAshishLine)" stroke-width="2" />
 
-      <text x="855" y="334" text-anchor="middle" font-size="14" font-weight="700" opacity="0"><tspan fill="#4ade80">Full-Stack Developer</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#e6edf3">Software Developer</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#38bdf8">Systems Engineer</tspan><animate attributeName="opacity" from="0" to="1" begin="0.35s" dur="0.35s" fill="freeze" /></text>
+      <text x="855" y="336" text-anchor="middle" font-size="16" font-weight="700" opacity="0"><tspan fill="#4ade80">Full-Stack Developer</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#e6edf3">Software Developer</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#38bdf8">Systems Engineer</tspan><animate attributeName="opacity" from="0" to="1" begin="0.35s" dur="0.35s" fill="freeze" /></text>
 
       <!-- Tagline -->
-      <text x="855" y="370" text-anchor="middle" font-size="13" fill="#8b949e" font-style="italic" opacity="0">// End-to-End Web Architecture · Scalable Backends · Production Systems<animate attributeName="opacity" from="0" to="1" begin="0.45s" dur="0.35s" fill="freeze" /></text>
+      <text x="855" y="376" text-anchor="middle" font-size="15" fill="#8b949e" font-style="italic" opacity="0">// End-to-End Web Apps · Scalable Backends · Production Systems<animate attributeName="opacity" from="0" to="1" begin="0.45s" dur="0.35s" fill="freeze" /></text>
 
       <!-- Blinking Prompt -->
-      <text x="855" y="420" text-anchor="middle" font-size="14.5" font-weight="700" xml:space="preserve"><tspan fill="#4ade80">ashish@github</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#38bdf8">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">ready --for-deployment </tspan><tspan fill="#4ade80">█<animate attributeName="opacity" values="1;1;0;0;1" dur="1.1s" repeatCount="indefinite" /></tspan></text>
+      <text x="855" y="434" text-anchor="middle" font-size="18.5" font-weight="700" xml:space="preserve"><tspan fill="#4ade80">ashish@github</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#38bdf8">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">ready --for-deployment </tspan><tspan fill="#4ade80">█<animate attributeName="opacity" values="1;1;0;0;1" dur="1.1s" repeatCount="indefinite" /></tspan></text>
     </g>
   </g>
 
