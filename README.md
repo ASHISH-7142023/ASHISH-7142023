@@ -182,37 +182,40 @@ For recruiter convenience, my technical toolkit is categorized below:
 
 ### 🛠️ Featured Engineering Projects
 
-Here are select projects demonstrating my system design, full-stack, and graphic engineering skills.
+Here are select projects demonstrating my system design, full-stack, AI engineering, and UI architecture skills.
 
 ---
 
 #### 🌟 Flagship Project: [Singh Cake Delight](https://github.com/ASHISH-7142023/SINGH-CAKE-DELIGHT)
-> **Live Demo:** [singh-cake-delight.vercel.app](https://singh-cake-delight.vercel.app) &nbsp;|&nbsp; **Status:** 🟢 `Production-Ready`
+> **Live Demo:** [singhcakedelight1981.vercel.app](https://singhcakedelight1981.vercel.app/) &nbsp;|&nbsp; **Status:** 🟢 `Production-Ready`
 
 <table width="100%">
   <tr>
     <td style="border: 1px solid rgba(74, 222, 128, 0.24); background: rgba(2, 12, 6, 0.4); border-radius: 12px; padding: 16px;">
-      <strong>🎯 Goal:</strong> An elegant full-stack cake-ordering storefront and scheduling admin dashboard designed with a warm, modern bakery theme.
+      <strong>🎯 Goal:</strong> An artisanal full-stack cake-ordering storefront, custom order scheduler, and admin operations dashboard built for real-world bakery fulfillment.
       <br/><br/>
       <strong>⚡ Tech Stack:</strong> 
       <code>React 18</code> &nbsp;|&nbsp; 
       <code>TypeScript</code> &nbsp;|&nbsp; 
       <code>Tailwind CSS</code> &nbsp;|&nbsp; 
+      <code>Shadcn UI</code> &nbsp;|&nbsp; 
+      <code>Framer Motion</code> &nbsp;|&nbsp; 
       <code>Express 5</code> &nbsp;|&nbsp; 
       <code>PostgreSQL</code> &nbsp;|&nbsp; 
       <code>Drizzle ORM</code> &nbsp;|&nbsp; 
-      <code>Redis</code> &nbsp;|&nbsp; 
-      <code>WhatsApp Cloud API</code>
+      <code>Google OAuth</code> &nbsp;|&nbsp; 
+      <code>Google Sheets API</code> &nbsp;|&nbsp; 
+      <code>SheetJS</code>
       <br/><br/>
       <strong>💡 Recruiter Highlight:</strong>
-      Demonstrates commercial-grade software architecture, transactional database safety (implementing optimistic locking in Drizzle ORM to resolve concurrent booking slot race conditions), and direct client communication loops via native WhatsApp Business integration.
+      Engineered for Vercel Serverless with PostgreSQL via Supabase Transaction Pooler (IPv4 port 6543), stateless signed <code>cookie-session</code> auth surviving container cold starts, real-time Google Sheets synchronization, and sanitized <code>.xlsx</code> workbook exports.
       <br/><br/>
       <strong>✨ Key Features:</strong>
       <ul>
-        <li><strong>Interactive Customizer:</strong> Real-time cake customization module calculating weight, flavor profiles, and tiered price adjustments dynamically.</li>
-        <li><strong>Auto-Scheduling Calendar:</strong> Advanced admin calendar view for order tracking, preparation scheduling, and automated delivery window blocking.</li>
-        <li><strong>Automated Notifications:</strong> Asynchronous background workers trigger immediate WhatsApp updates for order confirmation, payment receipt, and dispatch tracking.</li>
-        <li><strong>Optimized Infrastructure:</strong> Secure JWT authentication with HTTP-only cookies, Redis session caching, and structured database indexing for rapid queries.</li>
+        <li><strong>Interactive Customizer & Gallery:</strong> Dynamic cake weight, flavor, and tiered pricing calculator alongside curated bakery storefront galleries.</li>
+        <li><strong>Smart Scheduling & WhatsApp Checkout:</strong> Enforces 4-day advance booking and 7 AM–8 PM delivery windows with automated WhatsApp order confirmation redirects.</li>
+        <li><strong>Admin Dashboard & Spreadsheet Sync:</strong> Automated Google Sheets REST sync and one-click SheetJS Excel export (with 32,767-char image payload sanitization).</li>
+        <li><strong>Hardened Auth & Alerts:</strong> Google Sign-In, Nodemailer OTP password recovery, and admin IP/geolocation login alerts protected by Helmet and rate limiting.</li>
       </ul>
     </td>
   </tr>
@@ -221,36 +224,44 @@ Here are select projects demonstrating my system design, full-stack, and graphic
 ---
 
 #### 1. 🌌 [SyncStream](https://github.com/ASHISH-7142023/SyncStream)
-> **Status:** 🟡 `Under Development`
+> **Status:** 🟢 `Active Development`
 
-* **Goal**: A production-grade, horizontally-scalable real-time room chat application.
-* **Stack**: `React SPA` | `Spring Boot` | `Redis Pub/Sub` | `STOMP WebSockets`
-* **⚡ Recruiter Highlight**: Solves multi-node synchronization issues by implementing a Redis Pub/Sub cluster. Demonstrates proficiency in stateful WebSocket routing, low-latency messaging, connection auto-recovery policies, and premium glassmorphic visual animations.
-* **Key Features**: Dynamic group partitioning, real-time message broadcasting across distinct servers, connection recovery handlers, and fluid UI micro-interactions.
+* **Goal**: A real-time, horizontally-scalable, and end-to-end encrypted team communication platform.
+* **Stack**: `Java 21` | `Spring Boot` | `React` | `TypeScript` | `Tailwind CSS` | `MongoDB` | `Redis Pub/Sub` | `STOMP WebSockets` | `WebRTC` | `Docker` | `Nginx` | `Cypress`
+* **⚡ Recruiter Highlight**: Solves multi-node WebSocket state synchronization via Redis Pub/Sub across horizontally-scaled Spring Boot nodes, paired with local WebCrypto E2EE, STOMP-signaled P2P WebRTC voice lounges with TURN ICE relay, and containerized Nginx + Cypress E2E CI pipelines.
+* **Key Features**: Client-side WebCrypto E2EE chat, encrypted chunked file sharing via MongoDB GridFS, persistent Drop-In Voice Lounges with Push-to-Talk, and collaborative room apps (Whiteboard, Polls, Tic-Tac-Toe SyncBot, and Skribbl.io).
 
 #### 2. 📈 [FinSphere AI](https://github.com/ASHISH-7142023/FinSphere-AI)
 > **Live Demo:** [fin-sphere-ai-frontend.vercel.app](https://fin-sphere-ai-frontend.vercel.app/) &nbsp;|&nbsp; **Status:** 🟢 `Production-Ready`
 
-* **Goal**: Premium, cinematic personal finance super-app featuring interactive predictive charts.
-* **Stack**: `HTML5` | `Vanilla CSS3` | `ES6 JavaScript` | `SVGs`
-* **⚡ Recruiter Highlight**: Showcases visual development capabilities using math-driven rendering. Designed lightweight custom Bezier curves inside dynamic SVGs without external visualization libraries, reducing asset loading time by 90%.
-* **Key Features**: Interactive SVG Bezier forecasting timeline (scaling to 10-year plans), and a custom Credit Score Engine with dynamic sliders and SVG scoring gauges.
+* **Goal**: Premium, cinematic personal finance super-app MVP with glassmorphic UI, deterministic financial math simulators, and an AI Advisor.
+* **Stack**: `Next.js 15` | `TypeScript` | `Tailwind CSS` | `Recharts` | `Framer Motion` | `Express` | `PostgreSQL` | `Prisma ORM` | `Google Gemini API`
+* **⚡ Recruiter Highlight**: Full-stack TypeScript monorepo (`Next.js 15` App Router + `Express`/`Prisma`/`PostgreSQL` backend with in-memory fallback and E2E tests) combining deterministic math modeling, custom SVG Bezier forecasting curves, and Gemini AI "Approve & Execute" adjustment cards.
+* **Key Features**: Credit Score Engine & interactive SVG gauge simulator, 5- and 10-year dynamic SVG forecasting timelines, Lumi AI Advisor chat with offline rule fallback, simulated TouchID/FaceID WebAuthn & OAuth choosers, plus Investments, Mutual Funds, SIP, Insurance, and Merchant Khata views.
 
-#### 3. 🛍️ [Prime Pick](https://github.com/ASHISH-7142023/PRIME-PICK)
-> **Live Demo:** [prime-pick (GitHub Pages)](https://github.com/ASHISH-7142023/PRIME-PICK/deployments/github-pages) &nbsp;|&nbsp; **Status:** 🟢 `Production-Ready`
+#### 3. 🧠 [Generative AI-Powered NLP Productivity Workspace](https://github.com/ASHISH-7142023/Generative-AI-NLP-Productivity-Toolkit)
+> **Status:** 🟢 `Production-Ready` &nbsp;|&nbsp; **Infosys Springboard Capstone**
 
-* **Goal**: Clean, responsive multi-page e-commerce template for fashion garments.
-* **Stack**: `HTML5` | `Vanilla CSS3` | `jQuery` | `Remix Icons`
-* **⚡ Recruiter Highlight**: Focuses on micro-interactions and customer conversion optimization. Implements full local-storage shopping cart caching to keep interactions client-side and ultra-fast.
-* **Key Features**: Real-time product search filter, local shopping cart clone, custom cursor tracking layout overlay, and keyframe hover transitions.
+* **Goal**: Enterprise-grade full-stack AI productivity suite orchestrating four NLP workflows through OpenAI models with strict factual fidelity.
+* **Stack**: `FastAPI` | `Python` | `React 18` | `TypeScript` | `Tailwind CSS` | `OpenAI API` | `Spline 3D` | `Docker` | `pytest` | `Vitest`
+* **⚡ Recruiter Highlight**: Decoupled FastAPI + React 18 architecture enforcing zero client-side key exposure, strict non-execution guarantees for generated Python code, `X-Request-ID` correlation, per-IP rate limiting, CodeQL security scanning, and CI-verified `pytest` + `Vitest` suites.
+* **Key Features**: Exploratory Data Analysis & Matplotlib/Seaborn Code Generator (`.py` export), Factual Resume Generator, Calibrated Interview Question Generator, and Executive Meeting Notes Summarizer with `.txt`/PDF export and a Spline 3D hero workspace.
 
-#### 4. 🖼️ [Photo Gallery Project](https://github.com/ASHISH-7142023/photo-gallery-project)
-> **Live Demo:** [photo-gallery-project-six.vercel.app](https://photo-gallery-project-six.vercel.app/) &nbsp;|&nbsp; **Status:** 🟢 `Production-Ready`
+#### 4. 🛍️ [Prime Pick](https://github.com/ASHISH-7142023/PRIME-PICK)
+> **Live Demo:** [ashish-7142023.github.io/PRIME-PICK](https://ashish-7142023.github.io/PRIME-PICK/) &nbsp;|&nbsp; **Status:** 🟢 `Production-Ready`
 
-* **Goal**: A modern, highly responsive photo gallery application.
-* **Stack**: `React` | `Tailwind CSS` | `Framer Motion` | `Vite`
-* **⚡ Recruiter Highlight**: Emphasizes premium visual aesthetics with layout-aware fluid transitions, lazy loading of high-resolution images, and accessible full-screen overlay components.
-* **Key Features**: Auto-responsive image grid layout, custom category/tag-based in-memory filters, dynamic fullscreen image slider/lightbox modal, and micro-animations for interactive hover transitions.
+* **Goal**: Clean, responsive multi-page frontend e-commerce boutique storefront for fashion garments.
+* **Stack**: `HTML5` | `Vanilla CSS3` | `JavaScript` | `jQuery` | `Remix Icon`
+* **⚡ Recruiter Highlight**: Built purely with zero-backend frontend technologies to maximize load speed and conversion UX—implementing live tabular search filtering, DOM card cloning into a slide-out cart, custom cursor tracking, and keyframe hover transitions.
+* **Key Features**: Real-time jQuery table-row product filter (`searchTable.html`), slide-out cart drawer with notification ping and item removal, magnifying cursor tracker overlay, and simulated checkout flow.
+
+#### 5. 🖼️ [Photo Gallery Project (Larsen & Toubro Limited)](https://github.com/ASHISH-7142023/PHOTO-GALLERY-PROJECT)
+> **Live Demo:** [photo-gallery-project-six.vercel.app](https://photo-gallery-project-six.vercel.app/) &nbsp;|&nbsp; [GitHub Pages](https://ashish-7142023.github.io/PHOTO-GALLERY-PROJECT/) &nbsp;|&nbsp; **Status:** 🟢 `Production-Ready`
+
+* **Goal**: A state-of-the-art, corporate photo gallery web application designed for **Larsen & Toubro Limited**.
+* **Stack**: `HTML5` | `Vanilla CSS3` | `Vanilla ES6+ JavaScript`
+* **⚡ Recruiter Highlight**: Engineered from scratch without third-party frameworks using hardware-accelerated glassmorphism (`blur(12px)`) and custom `fetch()` + `history.pushState` SPA page transitions across 10+ category pages.
+* **Key Features**: SPA-style AJAX cross-fade routing, auto-generated category filter pills & instant search, Standard vs. Pinterest Masonry layout switcher, Light/Dark L&T themes, and upgraded Lightbox with 3s autoplay slideshow, link sharing, and photo download.
 
 ---
 
