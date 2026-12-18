@@ -31,11 +31,18 @@
 ```yml
 # system_specs.yml
 developer: Ashish Ranjan Singh
-target_roles: Full Stack Developer | Software Developer | Systems Engineer
-core_focus: End-to-End Web Applications, Distributed Backends & Scalable APIs
-tech_stack: TypeScript, React, Next.js, Java (Spring Boot), Node.js, Python (FastAPI), PostgreSQL, Redis, Docker
+roles: Full Stack Developer | Software Developer | Systems Engineer
+education: B.Tech CSE @ SOA ITER, Bhubaneswar
+focus: End-to-End Web Architecture, Distributed Backends & Scalable APIs
+backend: Java (Spring Boot), Node.js (Express 5), Python (FastAPI), Redis Pub/Sub, STOMP WebSockets, WebRTC
+frontend: React 18, Next.js 15, TypeScript, Tailwind CSS, Shadcn UI, Framer Motion
+databases_orms: PostgreSQL (Drizzle ORM, Prisma ORM), MongoDB (GridFS), SQLite, MySQL
+devops_testing: Docker, Nginx, GitHub Actions CI/CD, Vercel, Pytest, Vitest, Cypress E2E
+featured_projects: Singh Cake Delight · SyncStream · FinSphere AI · Generative AI NLP Workspace
+languages: TypeScript, JavaScript, Python, Java, C++, SQL, HTML5, CSS3
+venture: Founder & Developer @ Singh Cake Delight
 key_competency: Designing reliable, testable, high-throughput systems from database schema to production UI
-current_status: Open to SWE / ASE / Full-Stack opportunities | 🟢 Ready to contribute
+status: Active | 🟢 Open to SWE / ASE / Full-Stack Roles
 ```
 
 ### ✦ Hello, World! I'm Ashish Ranjan Singh 👋

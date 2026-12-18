@@ -211,30 +211,18 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
                 f'    <text x="28" y="{y_pos}" opacity="0" xml:space="preserve">{row_content}<animate attributeName="opacity" from="0" to="1" begin="{delay}s" dur="0.28s" fill="freeze" /></text>'
             )
 
-    specs = [
-        ("Role", "Full-Stack &amp; Systems Engineer"),
-        ("Education", "B.Tech CSE @ SOA ITER, BBSR"),
-        ("Focus", "Systems Architecture &amp; High-Fidelity UIs"),
-        ("Backend", "Java / Spring Boot · Node.js · Express · Redis"),
-        ("Frontend", "React · Next.js · TypeScript · Tailwind CSS"),
-        ("Database", "PostgreSQL · Drizzle ORM · MongoDB · SQLite"),
-        ("Projects", "Singh Cake Delight · SyncStream · FinSphere AI"),
-        ("Languages", "TypeScript · HTML · JS · Python · Java · C++"),
-        ("Venture", "Owner @ Singh Cake Delight"),
-        ("Status", "Open to SWE / ASE / Full-Stack Roles"),
-    ]
-
     name_art = [
-        " █████╗  ███████╗██╗  ██╗██╗███████╗██╗  ██╗",
-        "██╔══██╗██╔════╝██║  ██║██║██╔════╝██║  ██║",
-        "███████║███████╗███████║██║███████╗███████║",
-        "██╔══██║╚════██║██╔══██║██║╚════██║██╔══██║",
-        "██║  ██║███████║██║  ██║██║███████║██║  ██║",
-        "╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝╚══════╝╚═╝  ╚═╝",
+        " ██████╗    ███████╗  ██╗   ██╗  ██████╗   ███████╗  ██╗   ██╗",
+        "██╔═══██╗  ██╔═════╝   ██║   ██║  ╚═██╔═╝  ██╔═════╝   ██║   ██║",
+        "██║   ██║  ╚██████╗    ██║   ██║    ██║    ╚██████╗    ██║   ██║",
+        "████████║   ╚════██╗   ████████║    ██║     ╚════██╗   ████████║",
+        "██╔═══██║  ██╗   ██║   ██╔═══██║    ██║    ██╗   ██║   ██╔═══██║",
+        "██║   ██║  ╚██████╔╝   ██║   ██║  ██████╗  ╚██████╔╝   ██║   ██║",
+        "╚═╝   ╚═╝   ╚═════╝    ╚═╝   ╚═╝  ╚═════╝   ╚═════╝    ╚═╝   ╚═╝",
     ]
     name_lines: list[str] = []
     for i, row_text in enumerate(name_art):
-        yy = 66 + i * 12
+        yy = 148 + i * 17
         delay = round(0.05 + i * 0.04, 2)
         tspans_name: list[str] = []
         cur_kind: str | None = None
@@ -255,16 +243,7 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
             fill = "url(#gradGold)" if cur_kind == "block" else "#ca8a04"
             tspans_name.append(f'<tspan fill="{fill}">{"".join(run_buf)}</tspan>')
         name_lines.append(
-            f'      <text x="552" y="{yy}" font-size="11.5" font-weight="700" opacity="0" xml:space="preserve">{"".join(tspans_name)}<animate attributeName="opacity" from="0" to="1" begin="{delay}s" dur="0.3s" fill="freeze" /></text>'
-        )
-
-    spec_lines: list[str] = []
-    for i, (k, v) in enumerate(specs):
-        yy = 158 + i * 25
-        delay = round(0.15 + i * 0.08, 2)
-        dot = '<tspan fill="#22c55e">● </tspan>' if k == "Status" else ""
-        spec_lines.append(
-            f'    <text x="552" y="{yy}" font-size="14" opacity="0"><tspan fill="#4ade80" font-weight="700">{k}</tspan><tspan fill="#8b949e">: </tspan>{dot}<tspan fill="#e6edf3">{v}</tspan><animate attributeName="opacity" from="0" to="1" begin="{delay}s" dur="0.35s" fill="freeze" /></text>'
+            f'      <text x="582" y="{yy}" font-size="14.5" font-weight="700" opacity="0" xml:space="preserve">{"".join(tspans_name)}<animate attributeName="opacity" from="0" to="1" begin="{delay}s" dur="0.3s" fill="freeze" /></text>'
         )
 
     swatches = [
@@ -278,13 +257,12 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
         "#e6edf3",
     ]
     swatch_lines = [
-        f'    <rect x="{552 + i * 34}" y="424" width="26" height="16" rx="4" fill="{col}" stroke="#30363d" stroke-width="1" />'
+        f'      <rect x="{716 + i * 36}" y="388" width="26" height="16" rx="4" fill="{col}" stroke="#30363d" stroke-width="1" />'
         for i, col in enumerate(swatches)
     ]
 
     ascii_block = "\n".join(ascii_rows)
     name_block = "\n".join(name_lines)
-    specs_block = "\n".join(spec_lines)
     swatch_block = "\n".join(swatch_lines)
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Ashish Ranjan Singh ASCII Portrait and Terminal Profile">
@@ -334,19 +312,21 @@ def build_svg(sharp: list[list[float]], outer_bg: list[list[bool]], owner: str) 
       <path d="M1156,538 L1172,538 L1172,522" fill="none" stroke="#22c55e" stroke-width="2" />
     </g>
 
-    <!-- Neofetch Info Panel -->
+    <!-- Neofetch Hero Panel -->
     <g font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace">
 {name_block}
-      <line x1="552" y1="136" x2="1156" y2="136" stroke="#ca8a04" stroke-opacity="0.45" stroke-width="1.5" />
+      <line x1="572" y1="274" x2="1138" y2="274" stroke="#ca8a04" stroke-opacity="0.45" stroke-width="1.5" />
 
-{specs_block}
+      <text x="855" y="312" text-anchor="middle" font-size="14" font-weight="700" opacity="0"><tspan fill="#4ade80">Full-Stack Developer</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#e6edf3">Software Developer</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#38bdf8">Systems Engineer</tspan><animate attributeName="opacity" from="0" to="1" begin="0.35s" dur="0.35s" fill="freeze" /></text>
+
+      <!-- Tagline -->
+      <text x="855" y="350" text-anchor="middle" font-size="13" fill="#8b949e" font-style="italic" opacity="0">// End-to-End Web Architecture · Scalable Backends · Production Systems<animate attributeName="opacity" from="0" to="1" begin="0.45s" dur="0.35s" fill="freeze" /></text>
 
       <!-- Palette Swatches -->
 {swatch_block}
 
-      <!-- Tagline & Blinking Prompt -->
-      <text x="552" y="478" font-size="13" fill="#8b949e" font-style="italic">// Bridging performance engineering with aesthetic visual design</text>
-      <text x="552" y="512" font-size="14" font-weight="700" xml:space="preserve"><tspan fill="#4ade80">ashish@github</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#38bdf8">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">ready --for-deployment </tspan><tspan fill="#4ade80">█<animate attributeName="opacity" values="1;1;0;0;1" dur="1.1s" repeatCount="indefinite" /></tspan></text>
+      <!-- Blinking Prompt -->
+      <text x="855" y="462" text-anchor="middle" font-size="14.5" font-weight="700" xml:space="preserve"><tspan fill="#4ade80">ashish@github</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#38bdf8">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">ready --for-deployment </tspan><tspan fill="#4ade80">█<animate attributeName="opacity" values="1;1;0;0;1" dur="1.1s" repeatCount="indefinite" /></tspan></text>
     </g>
   </g>
 
